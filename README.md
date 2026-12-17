@@ -70,6 +70,8 @@ Cat Paywalls KMP is built using the [RevenueCat SDK for Kotlin Multiplatform](ht
 
 ## 🔨 How to Build This Project
 
+For a step-by-step walkthrough of the RevenueCat dashboard and this project, follow the [Setup Guide](docs/setup-guide/README.md).
+
 You can build this project with the few steps below:
 
 1. Configure your RevenueCat dashboard following [RevenueCat Google Play Integration codelab](https://revenuecat.github.io/codelabs/google-play.html#0), and [RevenueCat App Store Integration codelab](https://revenuecat.github.io/codelabs/app-store/index.html).
